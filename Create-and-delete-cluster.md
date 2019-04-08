@@ -1,15 +1,11 @@
 1. Common.
 
-*Create account
-*Install CLI
-
-Login
-
-Create cluster
-
-Configure kubectl
-
-Delete cluster
+* Create account
+* Install CLI
+* Login
+* Create cluster
+* Configure kubectl
+* Delete cluster
 
 2. GKE.
 
