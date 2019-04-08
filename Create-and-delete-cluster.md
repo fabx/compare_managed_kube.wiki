@@ -37,6 +37,24 @@ eksctl utils write-kubeconfig --name=<name>
 eksctl delete cluster -f cluster.yaml --verbose 5
 ```
 
+```yaml
+# A simple example of ClusterConfig object:
+--- 
+apiVersion: eksctl.io/v1alpha4
+kind: ClusterConfig
+
+metadata:
+  name: cluster-fab
+  region: eu-west-2
+
+nodeGroups:
+  - name: ng-1
+    instanceType: m5.large
+    desiredCapacity: 3
+
+```
+
+
 4. OVH
 
 OVH / Cloud / Kubernetes
