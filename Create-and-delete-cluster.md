@@ -31,7 +31,7 @@ https://github.com/weaveworks/eksctl/issues/204
 
 EC2 full access
 
-```
+```bash
 eksctl create cluster -f cluster.yaml --verbose 5
 eksctl utils write-kubeconfig --name=<name>
 eksctl delete cluster -f cluster.yaml --verbose 5
@@ -67,7 +67,7 @@ No CLI found
 
 5. AKS
 
-```
+```bash
 az group create --name aks-resource-group --location westeurope
 az aks create --name aks-cluster --resource-group aks-resource-group --node-count 2 --generate-ssh-keys
 az aks get-credentials --name aks-cluster --resource-group aks-resource-group
