@@ -24,9 +24,13 @@ gcloud container clusters delete fab-lab
 3. EKSCTL
 
 https://eksctl.io
+
 https://github.com/weaveworks/eksctl/issues/365
+
 https://github.com/weaveworks/eksctl/issues/204
+
 EC2 full access
+
 ```
 eksctl create cluster -f cluster.yaml --verbose 5
 eksctl utils write-kubeconfig --name=<name>
@@ -51,5 +55,3 @@ az aks create --name aks-cluster --resource-group aks-resource-group --node-coun
 az aks get-credentials --name aks-cluster --resource-group aks-resource-group
 az aks delete --name aks-cluster --resource-group aks-resource-group
 ```
-
-
