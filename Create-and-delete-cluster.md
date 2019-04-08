@@ -1,8 +1,7 @@
 1. Common.
 
-Create account
-
-Install CLI
+*Create account
+*Install CLI
 
 Login
 
