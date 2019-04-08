@@ -14,12 +14,12 @@ Delete cluster
 
 2. GKE.
 
-‘‘‘
+```
 gcloud config set compute/zone europe-west1-b
 gcloud container clusters create fab-lab --image-type=ubuntu —num-nodes=3
 gcloud container clusters get-credentials fab-lab
 gcloud container clusters delete fab-lab
-‘‘‘
+```
 
 3. EKSCTL
 
